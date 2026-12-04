@@ -1,3 +1,9 @@
+## [1.5.6](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-contracts/compare/v1.5.5...v1.5.6) (2026-12-04)
+
+### :repeat: Chores
+
+* **deps:** allow PHPUnit 13 beside 11.5 ([dc1dbc5](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-contracts/commit/dc1dbc5730442b30ca3839193aea5b35d2d1c241))
+
 ## [1.5.5](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-contracts/compare/v1.5.4...v1.5.5) (2026-11-20)
 
 ### :repeat: Chores

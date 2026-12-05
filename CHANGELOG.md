@@ -1,3 +1,9 @@
+## [1.5.7](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-contracts/compare/v1.5.6...v1.5.7) (2026-12-05)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.0 ([af36c34](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-contracts/commit/af36c34e7bc8d901d552932b50ac28c45024eb38))
+
 ## [1.5.6](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-contracts/compare/v1.5.5...v1.5.6) (2026-12-04)
 
 ### :repeat: Chores
